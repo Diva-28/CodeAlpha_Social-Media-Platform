@@ -1,0 +1,7 @@
+{
+  "name": "VibeShare - Social Connector",
+  "description": "A modern, minimalist social media platform featuring user profiles, real-time-like interactions, a follow system, and AI-powered post assistance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
